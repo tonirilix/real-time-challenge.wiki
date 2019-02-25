@@ -1,9 +1,9 @@
-# Instructions 
-All instructions should be done inside client folder
-
 ## Global Dependencies
 - Node 8.11.1 / Npm 5.6.0
 - Angular CLI: 7.3.3 (optional if you don't need to create extra elements)
+
+## General notes
+All instructions should be done inside client folder
 
 ## Install dependencies
 1. Do ```npm i```

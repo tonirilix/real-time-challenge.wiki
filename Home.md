@@ -36,3 +36,6 @@ This structure is very simple but helps to solve the current problem in a future
 - Authentication through jwt
 
 ![alt text](https://ucdbbb6c057991d70a7446228721.previews.dropboxusercontent.com/p/thumb/AAV1VEc5mL3urRZPZ0Z3XYlpbvRPG-XjlmOT4AvONnaG_7SzqxcBq3mYKqYNtrZffMQDuzJGclFtXaa5sLSO3nZpSIPajsBa1scDFmP1Y04aHraiECx4tsgGtG-tly7cDDtZZ91KEB68lzbwWlERxZHElHhyDTf4hLDpBAaGImDm081Lksyw1pfW5mpcPR6vYimmvfoOo9IeWiRxbp1eHkxHgMa60f5y1nr00Ji2OaAQQKwW9ji-yf84RlGVvrgqhvT3zhzKCgfQ2zY29sRGtxai/p.png?size_mode=5 "Client Structure")
+
+## Server functional focus
+Since the server code will be stored in lambdas it was easier to approach a more funcional programming structure to keep it simple as the requirements grow.

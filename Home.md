@@ -1,5 +1,5 @@
 ## Demo
-![Demo animation](https://lh3.googleusercontent.com/f5B_AXlG9n6OskMs36esDWxosk67LxAa3rd3Y9tHA3ZNctw16tHe8-mdVkyQGGs_f1Uc2cuSSw4Uyw=w2880-h1440-rw "Demo")
+![Demo animation](https://lh4.googleusercontent.com/WFggdcjtRYuHx9Vtq9oJQX3IIIKrTtZovuBsB3sJHR8mHGgG0n0rUSgALZ6SZXwCqtkMteoG2m3hQA=w2880-h1440-rw "Demo")
 
 ## Tech choices
 * **AWS Lambda**: Fault-tolerant application and continuos scaling is required. A microservice is useful when small methods need to be executed and they don't depend on the whole server to work.

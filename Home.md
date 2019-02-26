@@ -1,5 +1,5 @@
 ## Demo
-![Demo animation](https://lh4.googleusercontent.com/WFggdcjtRYuHx9Vtq9oJQX3IIIKrTtZovuBsB3sJHR8mHGgG0n0rUSgALZ6SZXwCqtkMteoG2m3hQA=w2880-h1440-rw "Demo")
+![Demo animation](https://s3.amazonaws.com/gbm-realtime2/gbm_demo.gif "Demo")
 
 ## Tech choices
 * **AWS Lambda**: Fault-tolerant application and continuos scaling is required. A microservice is useful when small methods need to be executed and they don't depend on the whole server to work.
@@ -20,12 +20,12 @@ In the image bellow, the squares in gray are elements that still need to be crea
 - Command patter
 - @ngrx implementation for a more predictable state management.
 
-![Modular client structure](https://lh5.googleusercontent.com/xyFj5-IjLPrqwLCHQJv8Eh8to3k1pL9WbnmnLVP2QqREpEiAjVeh2fuwTpkjgSThMHUh-FA1JJXdGw=w2880-h1440
+![Modular client structure](https://s3.amazonaws.com/gbm-realtime2/gbm-real-time-client-General+Client+Structure.png
  "Client Structure")
 
 
 ## Client async structure
-![Client async structure](https://lh4.googleusercontent.com/33oPJ3F16Fh5-f6OKFoYH4pJZ47BHJIWG4jODJ1_6wC6YQi8nV_m6TovxvU1I8Biz1S6c1KDVQompg=w2880-h1440-rw "Client async structure")
+![Client async structure](https://s3.amazonaws.com/gbm-realtime2/gbm-real-time-client-Async+Modules.png "Client async structure")
 
 ## Server structure proposal
 
@@ -35,7 +35,7 @@ This structure is very simple but helps to solve the current problem in a future
 - A utilities subnetwork. 
 - Authentication through jwt
 
-![Server structure proposal](https://lh4.googleusercontent.com/p5tgw9OGF22lO5xHl96m877jxt4zSQMh3yq6XbiNLz_jEhHt213MfonwRKlBT1C1KypIxnB4geKZNw=w2880-h1440 "Server structure proposal")
+![Server structure proposal](https://s3.amazonaws.com/gbm-realtime2/gbm-real-time-client-Server+General+Structure.png "Server structure proposal")
 
 ## Server functional focus
 Since the server code will be stored in lambdas it was easier to approach a more funcional programming structure to keep it simple as the requirements grow.

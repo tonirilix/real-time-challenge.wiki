@@ -17,7 +17,7 @@ A facade is needed for an easy access to a large body of code. Let the Senior de
 Async services are responsible to communicate with external sources through actions that will be executed by the specific gateway. Custom async services will be injected as needed, that way we only depend on abstractions. 
 
 In the image bellow, the squares in gray are elements that still need to be created for this demo: 
-- Command patter
+- Command pattern
 - @ngrx implementation for a more predictable state management.
 
 ![Modular client structure](https://s3.amazonaws.com/gbm-realtime2/gbm-real-time-client-General+Client+Structure.png
